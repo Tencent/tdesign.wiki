@@ -11,3 +11,33 @@ import * as Vue from 'vue/dist/vue.d.ts'; // Vue 3
 
 type TNode = React.ReactNode | ((createElement: Vue.CreateElement) => Vue.VNode) | Vue.Slot;
 ```
+
+TNode，用于表示自定义节点
+
+```js
+/**
+ * TNode For React
+ * TNode = ReactNode
+ * TNode<params> = (params) => ReactNode
+ */
+type TNode<T = undefined> = T extends {} ? ((props: T) => ReactNode) : ReactNode;
+
+/** TNode For Vue2(props) */
+type TNode<T = any> = (h: CreateElement, props?: T) => TNodeReturnValue;
+
+/** TNode For Vue3(props) */
+TNode = (h: typeof import('vue').h, props?: T) => import('vue').VNodeChild
+
+/** TNode For Vue(slot) */
+<template>
+ <div><slot name='content' /></div>
+</template>
+
+/** TNode For Angular */
+<div>
+ <ng-content></ng-content>
+</div>
+
+/** TNode For Miniprogram */
+<view><slot name='content' /></view>
+```
