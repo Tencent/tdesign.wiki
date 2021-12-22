@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-2-18
+> @chaishi ｜ 2021-2-18
 
 - 变更：`fileList` 更名为 `files`
 - 变更：`showFileList` 和 `listType` 移除，使用 `theme` 控制组件风格
