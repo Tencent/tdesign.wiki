@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-4-21
+> @chaishi | 2021-4-21
 
 #### 事件命名规范
 
