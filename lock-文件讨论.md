@@ -1,4 +1,4 @@
-@uyarn
+> @uyarn
 
 由于npm 7.x带来的breaking change, 见
 https://github.blog/2021-02-02-npm-7-is-now-generally-available/
