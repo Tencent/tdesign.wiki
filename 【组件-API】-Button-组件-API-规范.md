@@ -1,6 +1,6 @@
 author: @gnauhca
 
-date: 2021-4-21
+date: 2020-12-25
 
 Button 组件的设计逻辑更新，用户可以通过形式 + 主题定制 Button
 ![image](https://user-images.githubusercontent.com/15634204/147028738-c4bc9098-fc7f-40dd-a37f-e998be6704ee.png)
