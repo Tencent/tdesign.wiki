@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-01-22
+> @chaishi ｜ 2021-01-22
 
 - 变更：breadcrumb 移除 `size` 等 API
 - 变更：breadcrumbItem 移除 `overlay`，业务方可通过自定义面包屑内容定义下拉内容
