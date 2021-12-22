@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-01-27
+> @chaishi ｜ 2021-01-27
 
 - 变更：`footer` 数据类型由 `boolean/string/function` 缩减为 `boolean/function`
 - 变更：`attach` 数据类型由 `boolean/string/function` 缩减为 `string/function`
