@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-01-08
+> @chaishi ｜ 2021-01-08
 
 TDesign Table 有三大类：BaseTable / PrimaryTable / EnhancedTable ，默认 Table 为 API 最全的。分别包含哪些功能可以在 ** API 文档 table/examples/table/api.md ** 中查看
 
