@@ -1,6 +1,4 @@
-author: @gnauhca
-
-date: 2020-12-25
+> @gnauhca ｜ 2020-12-25
 
 ## 场景
 例：select 中用到了 popup 组件，需满足用户定义 select 内部 popup 的需求
