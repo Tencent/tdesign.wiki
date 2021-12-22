@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-01-15
+> @chaishi ｜ 2021-01-15
 
 - `value` 数据类型更为 `string`（先保证实现最基础的功能）
 - 没有设计 `inputWidth` 这个 API，需要移除，一般情况下，由业务方直接使用 style 或者 class 设置组件宽度
