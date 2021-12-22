@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-01-26
+> @chaishi ｜ 2021-01-26
 
 - 变更：TabPanel 组件 `name` 重命名为 `value`
 - 变更：TabPanel 组件 `closable` 重名为 `removable`
