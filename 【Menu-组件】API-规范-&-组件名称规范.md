@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-2-18
+> @chaishi ｜ 2021-2-18
 
 #### 组件命名
 
