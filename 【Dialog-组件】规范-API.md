@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-01-18
+> @chaishi ｜ 2021-01-18
 
 
 1. 变更：`mode` 可选值由 `modal/not-modal` 更为 `modal/modeless/normal`
