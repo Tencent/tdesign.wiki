@@ -1,6 +1,4 @@
-author: @chaishi
-
-date: 2021-1-31
+@chaishi ｜ 2021-1-31
 
 变更点较多，请直接查看最新 API 文档，如有疑问请联系 @chaishi
 定义：`TransferListType = 'source' | 'target'`
