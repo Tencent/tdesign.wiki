@@ -1,6 +1,16 @@
 - [**Home**](/Tencent/tdesign/wiki)
 - Contributing
+  - [什么是 TNode](https://github.com/Tencent/tdesign/wiki/%E4%BB%80%E4%B9%88%E6%98%AF-TNode)
+  - [组件 z-index](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6-z-index)
+  - [一个组件的诞生](https://github.com/Tencent/tdesign/wiki/%E4%B8%80%E4%B8%AA%E7%BB%84%E4%BB%B6%E7%9A%84%E8%AF%9E%E7%94%9F)
 - Maintaining
   - 
 - Archived
+  - [组件库名字讨论](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6%E5%BA%93%E5%90%8D%E5%AD%97%E8%AE%A8%E8%AE%BA)
   - [API注释规范](https://github.com/Tencent/tdesign/wiki/API%E6%B3%A8%E9%87%8A%E8%A7%84%E8%8C%83)
+  - [组件库构建方案](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6%E5%BA%93%E6%9E%84%E5%BB%BA%E6%96%B9%E6%A1%88)
+  - [测试方案](https://github.com/Tencent/tdesign/wiki/%E6%B5%8B%E8%AF%95%E6%96%B9%E6%A1%88)
+  - [组件市场建设讨论](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6%E5%B8%82%E5%9C%BA%E5%BB%BA%E8%AE%BE%E8%AE%A8%E8%AE%BA)
+  - [issue git robot 工作流](https://github.com/Tencent/tdesign/wiki/issue---git-robot-%E5%B7%A5%E4%BD%9C%E6%B5%81)
+  - [TDesign Icon 独立维护](https://github.com/Tencent/tdesign/wiki/TDesign-Icon-%E7%8B%AC%E7%AB%8B%E7%BB%B4%E6%8A%A4)
+  - [lock-文件讨论](https://github.com/Tencent/tdesign/wiki/lock-%E6%96%87%E4%BB%B6%E8%AE%A8%E8%AE%BA)
