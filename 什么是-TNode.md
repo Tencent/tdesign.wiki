@@ -20,13 +20,17 @@ TNode，用于表示自定义节点
  * TNode = ReactNode
  * TNode<params> = (params) => ReactNode
  */
-type TNode<T = undefined> = T extends {} ? ((props: T) => ReactNode) : ReactNode;
+type TNode<T = undefined> = T extends undefined ? ReactNode : (props: T) => ReactNode;
 
 /** TNode For Vue2(props) */
-type TNode<T = any> = (h: CreateElement, props?: T) => TNodeReturnValue;
+type TNodeReturnValue = import('vue/types/vnode').ScopedSlotReturnValue;
+
+type TNode<T = undefined> = T extends undefined
+  ? (h: Vue.CreateElement) => TNodeReturnValue
+  : (h: Vue.CreateElement, props: T) => TNodeReturnValue;
 
 /** TNode For Vue3(props) */
-TNode = (h: typeof import('vue').h, props?: T) => import('vue').VNodeChild
+type TNode<T = any> = (h: typeof import('vue').h, props?: T) => import('vue').VNodeChild;
 
 /** TNode For Vue(slot) */
 <template>
