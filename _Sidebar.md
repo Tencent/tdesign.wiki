@@ -1,6 +1,7 @@
 - [**Home**](/Tencent/tdesign/wiki)
 - [**腾讯开源企业级设计体系 TDesign**](https://github.com/Tencent/tdesign/wiki/%E8%85%BE%E8%AE%AF%E5%BC%80%E6%BA%90%E4%BC%81%E4%B8%9A%E7%BA%A7%E8%AE%BE%E8%AE%A1%E4%BD%93%E7%B3%BB-TDesign)
 - Contributing
+  - [组件 API 制定指引](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6-API-%E5%88%B6%E5%AE%9A%E6%8C%87%E5%BC%95)
   - [什么是 TNode](https://github.com/Tencent/tdesign/wiki/%E4%BB%80%E4%B9%88%E6%98%AF-TNode)
   - [组件 z-index](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6-z-index)
   - [一个组件的诞生](https://github.com/Tencent/tdesign/wiki/%E4%B8%80%E4%B8%AA%E7%BB%84%E4%BB%B6%E7%9A%84%E8%AF%9E%E7%94%9F)
