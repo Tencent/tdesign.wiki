@@ -24,7 +24,7 @@
 Popup/Drawer/Dialog 等组件可以尝试通过使用相同 zIndex 处理三者关系，先发生先显示，后发生后显示。相同层级使用 1500
 
 
-vue-mobile组件的层级关系
+## vue-mobile 组件的层级关系
 
 | 组件 | 建议 zIndex 范围 | 组件默认 zIndex
 | -- | -- | -- |
@@ -36,3 +36,6 @@ vue-mobile组件的层级关系
 
 Drawer、Dialog组件底层是基于Popup实现的，移动端这里Popup < Dialog = Drawer < Toast < Message。不过感觉Dialog < Drawer应该更合理点？
 
+## 小程序
+
+本来小程序应该和 mobile 一样的，但由于小程序原生组件 Tabbar 的权重 = 9999，因此所有组件的权重都在 mobile 的基础上 + 10000
