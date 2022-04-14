@@ -44,8 +44,8 @@ Drawer、Dialog组件底层是基于Popup实现的，移动端这里Popup < Dial
 
 | 组件 | 建议 zIndex 范围 | 组件默认 zIndex
 | -- | -- | -- |
-| Drawer 抽屉 （底层基于Popup） | 1500 ～ 1600 | 11500
-| Dialog 对话框（底层基于Popup） | 1500 ～ 1600 | 11500
+| Drawer 抽屉 （底层基于Popup） | 11500 ～ 11600 | 11500
+| Dialog 对话框（底层基于Popup） | 11500 ～ 11600 | 11500
 | Toast 组件 | 12000 ~ 12500 | 12000
 | Message 消息 | 15000 ~ 15100 | 15000
 | Popup 弹出层 | 11500 ～ 11600 | 11500
