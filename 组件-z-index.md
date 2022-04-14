@@ -1,11 +1,11 @@
 | 组件 | 建议 zIndex 范围 | 组件默认 zIndex
 | -- | -- | -- |
 | Affix | 500 ~ 600 | 500 |
-| Drawer | 1500 ～ 1600 | 1500
+| Drawer | 1500 ~ 1600 | 1500
 | Dialog 对话框 | 2500 ~ 2600 | 2500
 | Loading 组件 | 3500 ~ 3600 | 3500
 | Message 消息 | 5000 ~ 5100 | 5000
-| Popup 弹框气泡 | 5500 ～ 5600 | 5500
+| Popup 弹框气泡 | 5500 ~ 5600 | 5500
 | Notification 消息通知 | 6000 ~ 6100 | 6000
 
 1. PC 端没有 Toast 组件，规划范围应该分开；
@@ -28,11 +28,11 @@ Popup/Drawer/Dialog 等组件可以尝试通过使用相同 zIndex 处理三者�
 
 | 组件 | 建议 zIndex 范围 | 组件默认 zIndex
 | -- | -- | -- |
-| Drawer 抽屉 （底层基于Popup） | 1500 ～ 1600 | 1500
-| Dialog 对话框（底层基于Popup） | 1500 ～ 1600 | 1500
+| Drawer 抽屉 （底层基于Popup） | 1500 ~ 1600 | 1500
+| Dialog 对话框（底层基于Popup） | 1500 ~ 1600 | 1500
 | Toast 组件 | 2000 ~ 2500 | 2000
 | Message 消息 | 5000 ~ 5100 | 5000
-| Popup 弹出层 | 1500 ～ 1600 | 1500
+| Popup 弹出层 | 1500 ~ 1600 | 1500
 
 Drawer、Dialog组件底层是基于Popup实现的，移动端这里Popup < Dialog = Drawer < Toast < Message。不过感觉Dialog < Drawer应该更合理点？
 
@@ -44,9 +44,9 @@ Drawer、Dialog组件底层是基于Popup实现的，移动端这里Popup < Dial
 
 | 组件 | 建议 zIndex 范围 | 组件默认 zIndex
 | -- | -- | -- |
-| Drawer 抽屉 （底层基于Popup） | 11500 ～ 11600 | 11500
-| Dialog 对话框（底层基于Popup） | 11500 ～ 11600 | 11500
+| Drawer 抽屉 （底层基于Popup） | 11500 ~ 11600 | 11500
+| Dialog 对话框（底层基于Popup） | 11500 ~ 11600 | 11500
 | Toast 组件 | 12000 ~ 12500 | 12000
 | Message 消息 | 15000 ~ 15100 | 15000
-| Popup 弹出层 | 11500 ～ 11600 | 11500
+| Popup 弹出层 | 11500 ~ 11600 | 11500
 | DropdownMenu 下拉菜单 | 11500 ~ 11600 | 11600
