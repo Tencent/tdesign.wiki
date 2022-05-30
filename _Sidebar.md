@@ -6,7 +6,7 @@
   - [组件 z-index](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6-z-index)
   - [一个组件的诞生](https://github.com/Tencent/tdesign/wiki/%E4%B8%80%E4%B8%AA%E7%BB%84%E4%BB%B6%E7%9A%84%E8%AF%9E%E7%94%9F)
 - Maintaining
-  - [每次发版都要做的事](https://github.com/Tencent/tdesign-vue/blob/develop/PUBLISH.md)
+  - [每次发版都要做的事](https://github.com/Tencent/tdesign/wiki/release-guid.md)
   - [兼容性](https://github.com/Tencent/tdesign/wiki/Browser-Compatibility)
 - Archived
   - [组件库名字讨论](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6%E5%BA%93%E5%90%8D%E5%AD%97%E8%AE%A8%E8%AE%BA)
