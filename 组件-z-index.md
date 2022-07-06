@@ -33,6 +33,7 @@ Popup/Drawer/Dialog 等组件可以尝试通过使用相同 zIndex 处理三者�
 | Toast 组件 | 2000 ~ 2500 | 2000
 | Message 消息 | 5000 ~ 5100 | 5000
 | Popup 弹出层 | 1500 ~ 1600 | 1500
+| Overlay 遮罩层 | 1000 ~ 1500 | 1000
 
 Drawer、Dialog组件底层是基于Popup实现的，移动端这里Popup < Dialog = Drawer < Toast < Message。不过感觉Dialog < Drawer应该更合理点？
 
@@ -50,3 +51,4 @@ Drawer、Dialog组件底层是基于Popup实现的，移动端这里Popup < Dial
 | Message 消息 | 15000 ~ 15100 | 15000
 | Popup 弹出层 | 11500 ~ 11600 | 11500
 | DropdownMenu 下拉菜单 | 11500 ~ 11600 | 11600
+| Overlay 遮罩层 | 11000 ~ 11500 | 11000
