@@ -8,6 +8,7 @@
 - Maintaining
   - [每次发版都要做的事](https://github.com/Tencent/tdesign/wiki/release-guid)
   - [兼容性](https://github.com/Tencent/tdesign/wiki/Browser-Compatibility)
+  - [官网公告规则](https://github.com/Tencent/tdesign/wiki/Announcement-Rules)
 - Archived
   - [组件库名字讨论](https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6%E5%BA%93%E5%90%8D%E5%AD%97%E8%AE%A8%E8%AE%BA)
   - [API注释规范](https://github.com/Tencent/tdesign/wiki/API%E6%B3%A8%E9%87%8A%E8%A7%84%E8%8C%83)
