@@ -213,9 +213,9 @@ zIndex 规范：https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6-z-ind
 | 有边框（默认无边框组件） | bordered | Boolean |
 | 无边框（默认有边框组件） | borderless | Boolean |
 |元素呈现位置，示例：center 或 top|	placement|	String|
-|关闭按钮|	|closeBtn|	String/Boolean/TNode|
-|确认按钮|	|confirmBtn|	String/Object/TNode|
-|取消按钮|	|cancelBtn|	String/Object/tNode|
+|关闭按钮| closeBtn |	String/Boolean/TNode|
+|确认按钮| confirmBtn |	String/Object/TNode|
+|取消按钮| cancelBtn |	String/Object/tNode|
 |偏移量，示例：[-100, '10em']|	offset|	|Array<string | number>|
 |空数据元素，默认值 '暂无数据'|	empty|	String/TNode|
 |是否可搜索过滤|	filterable|	Boolean|
