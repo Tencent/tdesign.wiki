@@ -206,6 +206,12 @@ zIndex 规范：https://github.com/Tencent/tdesign/wiki/%E7%BB%84%E4%BB%B6-z-ind
 |描述组件不同风格|	theme	|String|
 |尺寸，可选值：small/medium/large|	size|	String|
 |是否可见	|visible	|Boolean|
+| 禁用状态 | disabled | Boolean |
+| 只读状态 | readonly | Boolean |
+| 是否多选 | multiple | Boolean |
+| 布局 | layout | String |
+| 有边框（默认无边框组件） | bordered | Boolean |
+| 无边框（默认有边框组件） | borderless | Boolean |
 |元素呈现位置，示例：center 或 top|	placement|	String|
 |关闭按钮|	|closeBtn|	String/Boolean/TNode|
 |确认按钮|	|confirmBtn|	String/Object/TNode|
